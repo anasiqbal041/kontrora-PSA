@@ -31,4 +31,10 @@ This repository is maintained by Anas Iqbal.
 - Improve application architecture.
 - Maintain secure account-level access.
 - Improve documentation and testing.
+- ## Testing
+
+Before submitting changes:
+- Review the updated documentation.
+- Verify all setup instructions.
+- Check links and formatting.
     
