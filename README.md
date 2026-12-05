@@ -23,10 +23,12 @@ Implement **Estimates** scoped to accounts:
 4. API: server-side list/filter, create with `Idempotency-Key`, get by id
 5. UI under account context: list, create draft, line-item editor
 
-## Evaluation     
+## Project Maintenance
 
-Schema & tenancy · Money-touching API correctness · RBAC · Code judgment · Fork README
+This repository is maintained by Anas Iqbal.
+
+### Development Goals
+- Improve application architecture.
+- Maintain secure account-level access.
+- Improve documentation and testing.
     
-## Submission
-
-Share your fork URL (no PRs). Fork README must cover architecture decisions, security/tenancy review, how to run tests, and what you'd ship next (e.g. Stripe, reconciliation).
