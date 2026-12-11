@@ -1,4 +1,4 @@
- # Kontrora — Staff Engineer Assignment (Revenue & Billing)
+  # Kontrora — Staff Engineer Assignment (Revenue & Billing)
 
 PSA platform (Next.js App Router + Supabase). Ship one revenue slice end-to-end in **2–3 hours**. Quality over completeness.
 
