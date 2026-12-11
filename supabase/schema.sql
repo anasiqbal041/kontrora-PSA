@@ -4,7 +4,7 @@
 -- Run this in the Supabase SQL Editor (Dashboard → SQL Editor)
  -- =============================================================
 
--- Enable UUID generation
+-- Enable UUID generation 
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
 
 -- =============================================================
