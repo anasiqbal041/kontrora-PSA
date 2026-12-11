@@ -4,7 +4,7 @@
 -- Safe to re-run (IF NOT EXISTS).
 -- =============================================================
 
-CREATE TABLE IF NOT EXISTS escrows (
+ CREATE TABLE IF NOT EXISTS escrows (
   id                     UUID PRIMARY KEY DEFAULT gen_random_uuid(),
   project_id             UUID NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
   client_id              UUID NOT NULL REFERENCES user_profiles(id) ON DELETE RESTRICT,
