@@ -4,7 +4,7 @@
 -- =============================================================
 
 -- 1. Safe patches for DBs that applied an older schema.sql
-ALTER TABLE user_profiles
+ ALTER TABLE user_profiles
   ADD COLUMN IF NOT EXISTS bio TEXT,
   ADD COLUMN IF NOT EXISTS skills TEXT[] NOT NULL DEFAULT '{}',
   ADD COLUMN IF NOT EXISTS has_completed_onboarding BOOLEAN NOT NULL DEFAULT FALSE;
