@@ -2,7 +2,7 @@
 -- =============================================================
 -- KONTRORA / NIXORA - COMPLETE DATABASE SCHEMA
 -- Run this in the Supabase SQL Editor (Dashboard → SQL Editor)
--- =============================================================
+ -- =============================================================
 
 -- Enable UUID generation
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
